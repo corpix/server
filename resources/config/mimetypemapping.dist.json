@@ -62,6 +62,7 @@
 	"excalidraw": ["application/vnd.excalidraw+json"],
 	"exe": ["application/x-ms-dos-executable"],
 	"fb2": ["application/x-fictionbook+xml", "text/plain"],
+	"fcstd": ["application/x-extension-fcstd"],
 	"flac": ["audio/flac"],
 	"flv": ["video/x-flv"],
 	"fodg": ["application/vnd.oasis.opendocument.graphics-flat-xml"],

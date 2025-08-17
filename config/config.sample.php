@@ -1507,7 +1507,16 @@ $CONFIG = [
 	'OC\Preview\PNG',
 	'OC\Preview\TXT',
 	'OC\Preview\XBitmap',
+	'OC\Preview\FreeCAD',
 ],
+
+/**
+ * Custom path for freecadpreview binary
+ *
+ * Defaults to ``null`` and falls back to searching ``freecadpreview``
+ * in the configured ``PATH`` environment
+ */
+'preview_freecad_path' => '/usr/bin/freecadpreview',
 
 /**
  * Maximum file size for metadata generation.
